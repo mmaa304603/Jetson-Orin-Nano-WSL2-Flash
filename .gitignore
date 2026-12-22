@@ -1,0 +1,16 @@
+# Keep private/generated artifacts outside source control.
+*.log
+*.img
+*.vhdx
+*.deb
+bzImage
+Linux_for_Tegra/
+WSL2-Linux-Kernel/
+.nvsdkm/
+.ssh/
+.wslconfig
+*.pem
+*.key
+.env
+.env.*
+.DS_Store
